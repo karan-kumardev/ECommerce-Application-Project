@@ -1,5 +1,5 @@
-// cart.js - draws the cart page from localStorage + the products array.
-// Needs products-data.js and main.js to be loaded first (see script order in cart.html).
+// cart.js - draws the cart page from localStorage + the products loaded from /api/products.
+// Needs main.js loaded first (it has loadProducts and the cart helpers).
 
 const cartItems = document.getElementById("cart-items");
 const cartSummary = document.getElementById("cart-summary");

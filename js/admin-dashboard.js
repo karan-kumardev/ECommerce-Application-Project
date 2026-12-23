@@ -27,7 +27,7 @@ async function start() {
             statCard("Pending orders", stats.pendingOrders, stats.pendingOrders > 0 ? "stat-card--alert" : "") +
             statCard("Customers", stats.customers) +
             statCard("Products", stats.products) +
-            statCard("Revenue", money(stats.revenue));
+            statCard("Revenue (successful orders)", money(stats.revenue));
 
         // ----- latest 5 orders -----
         if (orders.length === 0) {

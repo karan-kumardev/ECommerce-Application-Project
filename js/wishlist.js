@@ -1,5 +1,5 @@
 // wishlist.js - shows the saved products and builds the PDF download.
-// Needs jspdf, products-data.js and main.js loaded first (see script order in wishlist.html).
+// Products come from /api/products. Needs jspdf and main.js loaded first .
 
 const grid = document.getElementById("wishlist-grid");
 const countText = document.getElementById("wishlist-count");
@@ -52,7 +52,7 @@ grid.addEventListener("click", event => {
     }
 });
 
-// PDF: a title, the date, then an unordered (bulleted) list of the saved products
+
 pdfBtn.addEventListener("click", () => {
     const saved = getSavedProducts();
     if (saved.length === 0) return;

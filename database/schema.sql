@@ -88,3 +88,5 @@ CREATE TABLE order_items (
     FOREIGN KEY (product_id) REFERENCES products(id)
 ) ENGINE=InnoDB;
 
+use shop_db;
+select * from users;

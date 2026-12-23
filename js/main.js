@@ -8,7 +8,7 @@ async function loadProducts() {
     return products;
 }
 
-// the database stores pending / successful / cancelled; the screens say "Successful" for successful
+// the database stores pending / successful; the screens say "Successful" for successful
 function statusLabel(status) {
     return status === "successful" ? "Successful" : status;
 }
@@ -31,6 +31,7 @@ function userSuffix() {
     return id ? "_" + id : "";
 }
 function cartKey() { return "cart" + userSuffix(); }
+
 function wishlistKey() { return "wishlist" + userSuffix(); }
 
 // reads a list from localStorage; if the stored text is missing, broken or not a list, returns []

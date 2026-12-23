@@ -1,5 +1,5 @@
 // product.js - fills product.html for the product named in the URL (product.html?id=5).
-// Needs products-data.js and main.js (for makeStars and addToCart) loaded first.
+// The product comes from /api/products/<id>. Needs main.js 
 
 const detail = document.getElementById("product-detail");
 const reviewsSection = document.getElementById("reviews");

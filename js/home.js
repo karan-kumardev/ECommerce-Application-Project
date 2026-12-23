@@ -1,5 +1,5 @@
 // home.js - renders the product grid and handles search, filters and sorting.
-// products-data.js loads first, so the `products` array already exists here.
+// The products come from /api/products (loadProducts in main.js), which reads them from MySQL.
 
 const grid = document.getElementById("product-grid");
 const count =document.getElementById("product-count");
