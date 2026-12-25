@@ -46,7 +46,7 @@
     width: 96px;
     height: 96px;
     object-fit: cover;
-    background: #eceefb;
+    background: var(--color-image-bg);
     border-radius: var(--radius-md);
 }
 
@@ -80,7 +80,7 @@
     border: 0;
     font-size: 1.1rem;
     color: var(--color-ink);
-    background: #f9faff;
+    background: var(--color-surface-2);
     transition: background-color 0.15s, color 0.15s;
 }
 
@@ -112,7 +112,7 @@
 }
 
 .cart-item__remove:hover {
-    background: #fee2e2;
+    background: var(--color-danger-soft);
 }
 
 /* ---------- Summary ---------- */

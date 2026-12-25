@@ -112,7 +112,7 @@
     border-radius: var(--radius-md);
     font: inherit;
     color: var(--color-ink);
-    background: #f9faff;
+    background: var(--color-surface-2);
     transition: border-color 0.15s, background-color 0.15s;
 }
 
@@ -125,7 +125,7 @@
 .address-form__input--error,
 .address-form__input--error:focus {
     border-color: var(--color-danger);
-    background: #fef2f2;
+    background: var(--color-danger-soft);
 }
 
 .address-form__error {
@@ -162,7 +162,7 @@
     width: 52px;
     height: 52px;
     object-fit: cover;
-    background: #eceefb;
+    background: var(--color-image-bg);
     border-radius: var(--radius-sm);
 }
 
@@ -209,11 +209,11 @@
 
 .checkout-message {
     padding: 10px 12px;
-    border: 1px solid #fecaca;
+    border: 1px solid var(--color-danger-border);
     border-radius: var(--radius-md);
     font-size: 0.9rem;
     color: var(--color-danger);
-    background: #fef2f2;
+    background: var(--color-danger-soft);
 }
 
 /* ---------- Receipt ---------- */
@@ -254,8 +254,8 @@
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: capitalize;
-    color: #b45309;
-    background: #fef3c7;
+    color: var(--color-warn);
+    background: var(--color-warn-soft);
 }
 
 .receipt__status--successful {
@@ -265,7 +265,7 @@
 
 .receipt__status--cancelled {
     color: var(--color-danger);
-    background: #fee2e2;
+    background: var(--color-danger-soft);
 }
 
 .receipt__cols {
@@ -379,6 +379,19 @@
     .site-footer,
     .receipt__actions {
         display: none !important;
+    }
+
+    /* print on white paper: undo the dark theme */
+    :root {
+        --color-ink: #111111;
+        --color-text: #222222;
+        --color-muted: #555555;
+        --color-bg: #ffffff;
+        --color-surface: #ffffff;
+        --color-surface-2: #ffffff;
+        --color-border: #cccccc;
+        --color-ok: #15803d;
+        --color-warn: #b45309;
     }
 
     body {

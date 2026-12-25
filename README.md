@@ -1,4 +1,5 @@
 # Mini E-Commerce Website
+# BLAZEE
 
 Web Engineering project (Semester 5, IBA Sukkur) by **Karan Kumar**
 
@@ -16,7 +17,7 @@ A small online shop built with plain **HTML, CSS and JavaScript** on the front e
 - Account page: profile, saved addresses, order history
 
 **Admin**
-- Dashboard: orders, products, customers, revenue, pending orders
+- Dashboard: orders, products, customers, revenue (successful orders only), pending orders
 - Add, edit and delete products
 - View all orders; mark a pending order **Successful** or **Cancelled** (cancelling restores stock)
 - Customers see the updated status in their account
